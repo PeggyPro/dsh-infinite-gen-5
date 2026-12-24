@@ -14,4 +14,5 @@ third_party/*
 /scratch/
 /adapters/vmci/native/*.obj
 README_RUN.md
+README_USED.md
 .idea
