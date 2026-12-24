@@ -13,3 +13,5 @@ third_party/*
 .downloads/
 /scratch/
 /adapters/vmci/native/*.obj
+README_RUN.md
+.idea
